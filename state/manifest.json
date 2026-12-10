@@ -1,24 +1,24 @@
 {
   "schema_version": 8,
-  "updated_at": "2026-12-09T12:59:24+00:00",
+  "updated_at": "2026-12-10T04:20:57+00:00",
   "store": "neon",
   "dataset_id": "112834e3-3293-4094-ab31-23efd70b68a0",
   "rows": {
-    "snapshots": 1169,
-    "trigger_events": 1169,
-    "labels": 33575,
-    "outcome_observations": 22734,
-    "scores": 39959,
-    "social_observations": 4659,
-    "safety_observations": 13063
+    "snapshots": 1174,
+    "trigger_events": 1174,
+    "labels": 33596,
+    "outcome_observations": 22766,
+    "scores": 39984,
+    "social_observations": 4678,
+    "safety_observations": 13089
   },
   "appended_last_run": {
-    "snapshots": 3,
-    "trigger_events": 3,
-    "labels": 12,
-    "outcome_observations": 30,
-    "scores": 24,
-    "social_observations": 18,
+    "snapshots": 5,
+    "trigger_events": 5,
+    "labels": 21,
+    "outcome_observations": 32,
+    "scores": 25,
+    "social_observations": 19,
     "safety_observations": 26
   },
   "note": "The dataset lives in Neon, in append-only journal_* tables. The .jsonl files beside this manifest are the git journal as it stood when the dataset moved there; they are kept exactly as they were and never written again. This file is the collector's heartbeat."
