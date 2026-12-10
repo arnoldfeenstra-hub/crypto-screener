@@ -1,23 +1,23 @@
 {
   "schema_version": 8,
-  "updated_at": "2026-12-10T04:20:57+00:00",
+  "updated_at": "2026-12-10T19:57:14+00:00",
   "store": "neon",
   "dataset_id": "112834e3-3293-4094-ab31-23efd70b68a0",
   "rows": {
-    "snapshots": 1174,
-    "trigger_events": 1174,
-    "labels": 33596,
-    "outcome_observations": 22766,
-    "scores": 39984,
-    "social_observations": 4678,
-    "safety_observations": 13089
+    "snapshots": 1180,
+    "trigger_events": 1180,
+    "labels": 33609,
+    "outcome_observations": 22797,
+    "scores": 40012,
+    "social_observations": 4697,
+    "safety_observations": 13115
   },
   "appended_last_run": {
-    "snapshots": 5,
-    "trigger_events": 5,
-    "labels": 21,
-    "outcome_observations": 32,
-    "scores": 25,
+    "snapshots": 6,
+    "trigger_events": 6,
+    "labels": 13,
+    "outcome_observations": 31,
+    "scores": 28,
     "social_observations": 19,
     "safety_observations": 26
   },
