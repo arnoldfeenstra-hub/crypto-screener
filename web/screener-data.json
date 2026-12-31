@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:50:31+00:00",
+  "generated_at": "2026-12-31T06:56:09+00:00",
   "phase": "0",
   "mode": "collected",
   "paper_mode": true,
@@ -314,19 +314,19 @@
     "triggered_tokens": 1290,
     "complete_social_series": 0,
     "survivors_7d": 396,
-    "dead_7d": 844,
-    "dead_per_survivor": 2.1313131313131315,
+    "dead_7d": 846,
+    "dead_per_survivor": 2.1363636363636362,
     "min_triggered_tokens": 300,
     "min_dead_per_survivor": 20,
     "exit_criteria_met": false,
     "snapshots_scored": 200,
-    "outcome_observations": 24111,
-    "social_observations": 5152,
-    "labelled_snapshots": 1289,
-    "excluded_on_evidence": 164,
-    "excluded_as_unmeasured": 34,
+    "outcome_observations": 24138,
+    "social_observations": 5158,
+    "labelled_snapshots": 1290,
+    "excluded_on_evidence": 167,
+    "excluded_as_unmeasured": 31,
     "safety_checked": 1286,
-    "safety_observations": 14551
+    "safety_observations": 14579
   },
   "calibration": {
     "verdict": "not_ready",
@@ -335,9 +335,9 @@
     "threshold": 1.5,
     "base_rate_by_mcap_band": {
       "<500k": {
-        "n": 608,
+        "n": 609,
         "positives": 61,
-        "base_rate": 0.10032894736842106
+        "base_rate": 0.10016420361247948
       },
       "500k-2m": {
         "n": 517,
@@ -361,19 +361,19 @@
     "is_calibration": false,
     "label": "max_multiple_6h",
     "threshold": 1.5,
-    "rows": 1287,
+    "rows": 1288,
     "positives": 127,
-    "base_rate": 0.09867909867909867,
-    "verdict": "1287 tokens, 127 reached max_multiple_6h >= 1.5x -- a base rate of 9.9% [8.4%, 11.6%]. Phase 0's gate is NOT met (0/300 triggered tokens with a complete social series, 2.1/20 dead per survivor), so nothing below is a calibration and no weight in prompts/score.md may be changed on it. Features that separated out of sample and survived age stratification: price_change_1h_pct, value_per_trade, buy_pressure_24h. Treat them as leads to collect against, not as a measured edge.",
+    "base_rate": 0.0986024844720497,
+    "verdict": "1288 tokens, 127 reached max_multiple_6h >= 1.5x -- a base rate of 9.9% [8.3%, 11.6%]. Phase 0's gate is NOT met (0/300 triggered tokens with a complete social series, 2.1/20 dead per survivor), so nothing below is a calibration and no weight in prompts/score.md may be changed on it. Features that separated out of sample and survived age stratification: price_change_1h_pct, value_per_trade, buy_pressure_24h. Treat them as leads to collect against, not as a measured edge.",
     "leads": [
       {
         "feature": "price_change_1h_pct",
-        "n": 991,
+        "n": 992,
         "positives": 64,
-        "auc": 0.6788531553398058,
+        "auc": 0.6787951239224138,
         "auc_ci": [
-          0.6045830772162262,
-          0.7531232334633855
+          0.6045247532794819,
+          0.7530654945653458
         ],
         "auc_out_of_sample": 0.6135593220338983,
         "auc_out_of_sample_ci": [
@@ -381,12 +381,12 @@
           0.9551200357205767
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 2.189709595959596,
-        "tie_share": 0.0030272452068617556,
+        "top_decile_lift": 2.191919191919192,
+        "tie_share": 0.0030241935483870967,
         "tie_value": 208.0,
         "auc_by_age_band": {
           "<1h": 0.5213141025641026,
-          "1-6h": 0.6739751344086021,
+          "1-6h": 0.673900293255132,
           "6-48h": 0.6127777777777778,
           ">48h": 0.9040650406504065
         },
@@ -397,12 +397,12 @@
       },
       {
         "feature": "value_per_trade",
-        "n": 1287,
+        "n": 1288,
         "positives": 127,
-        "auc": 0.6346185175128971,
+        "auc": 0.6349196660494958,
         "auc_ci": [
-          0.5804827538092929,
-          0.6887542812165013
+          0.5807888731199856,
+          0.689050458979006
         ],
         "auc_out_of_sample": 0.6622922134733158,
         "auc_out_of_sample_ci": [
@@ -410,12 +410,12 @@
           0.9026160963989085
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 1.3459030511811025,
-        "tie_share": 0.000777000777000777,
+        "top_decile_lift": 1.3469488188976377,
+        "tie_share": 0.0007763975155279503,
         "tie_value": 120.02728921412664,
         "auc_by_age_band": {
           "<1h": 0.5295871773366881,
-          "1-6h": 0.6138173500508303,
+          "1-6h": 0.6146661031276416,
           "6-48h": 0.8324530516431925,
           ">48h": 0.7669117647058824
         },
@@ -426,25 +426,25 @@
       },
       {
         "feature": "buy_pressure_24h",
-        "n": 1008,
+        "n": 1009,
         "positives": 64,
-        "auc": 0.6104839777542372,
+        "auc": 0.609837962962963,
         "auc_ci": [
-          0.5350712983195216,
-          0.6858966571889529
+          0.5344261137820756,
+          0.6852498121438504
         ],
-        "auc_out_of_sample": 0.7077777777777777,
+        "auc_out_of_sample": 0.7055555555555556,
         "auc_out_of_sample_ci": [
-          0.3750888416242918,
+          0.3724286525836709,
           1.0
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 2.0475000000000003,
-        "tie_share": 0.002976190476190476,
+        "top_decile_lift": 1.891875,
+        "tie_share": 0.002973240832507433,
         "tie_value": 1.0,
         "auc_by_age_band": {
           "<1h": 0.6625,
-          "1-6h": 0.5322997416020672,
+          "1-6h": 0.5309278350515464,
           "6-48h": 0.5383783783783784,
           ">48h": 0.6090342679127726
         },
@@ -457,25 +457,25 @@
     "features": [
       {
         "feature": "volume_accel_1h_6h",
-        "n": 1005,
+        "n": 1006,
         "positives": 64,
-        "auc": 0.6834650637619554,
+        "auc": 0.6833698248407644,
         "auc_ci": [
-          0.609375168449831,
-          0.7575549590740798
+          0.6092781240849713,
+          0.7574615255965574
         ],
-        "auc_out_of_sample": 0.7837235228539576,
+        "auc_out_of_sample": 0.7814938684503902,
         "auc_out_of_sample_ci": [
-          0.47383289897022524,
+          0.4706957293682935,
           1.0
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 2.1984375000000003,
-        "tie_share": 0.1791044776119403,
+        "top_decile_lift": 2.2006250000000005,
+        "tie_share": 0.17892644135188868,
         "tie_value": 6.0,
         "auc_by_age_band": {
           "<1h": 0.5064102564102564,
-          "1-6h": 0.6877552721513712,
+          "1-6h": 0.6872297971400066,
           "6-48h": 0.5789189189189189,
           ">48h": 0.8230647709320695
         },
@@ -486,12 +486,12 @@
       },
       {
         "feature": "price_change_1h_pct",
-        "n": 991,
+        "n": 992,
         "positives": 64,
-        "auc": 0.6788531553398058,
+        "auc": 0.6787951239224138,
         "auc_ci": [
-          0.6045830772162262,
-          0.7531232334633855
+          0.6045247532794819,
+          0.7530654945653458
         ],
         "auc_out_of_sample": 0.6135593220338983,
         "auc_out_of_sample_ci": [
@@ -499,12 +499,12 @@
           0.9551200357205767
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 2.189709595959596,
-        "tie_share": 0.0030272452068617556,
+        "top_decile_lift": 2.191919191919192,
+        "tie_share": 0.0030241935483870967,
         "tie_value": 208.0,
         "auc_by_age_band": {
           "<1h": 0.5213141025641026,
-          "1-6h": 0.6739751344086021,
+          "1-6h": 0.673900293255132,
           "6-48h": 0.6127777777777778,
           ">48h": 0.9040650406504065
         },
@@ -515,25 +515,25 @@
       },
       {
         "feature": "age_minutes",
-        "n": 1285,
+        "n": 1286,
         "positives": 127,
-        "auc": 0.3273292263337549,
+        "auc": 0.3274883995842194,
         "auc_ci": [
-          0.283303546683216,
-          0.37135490598429377
+          0.2834537659232624,
+          0.3715230332451764
         ],
-        "auc_out_of_sample": 0.8210526315789474,
+        "auc_out_of_sample": 0.8206140350877194,
         "auc_out_of_sample_ci": [
-          0.6143221931521002,
+          0.6137148020857792,
           1.0
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 2.2133366141732282,
-        "tie_share": 0.010116731517509728,
+        "top_decile_lift": 2.21505905511811,
+        "tie_share": 0.01010886469673406,
         "tie_value": 34.0,
         "auc_by_age_band": {
           "<1h": 0.4198117603205666,
-          "1-6h": 0.42104371399525586,
+          "1-6h": 0.4217666948436179,
           "6-48h": 0.4677230046948357,
           ">48h": 0.3985294117647059
         },
@@ -544,25 +544,25 @@
       },
       {
         "feature": "price_change_24h_pct",
-        "n": 1006,
+        "n": 1007,
         "positives": 64,
-        "auc": 0.6429388933121019,
+        "auc": 0.6430110021208908,
         "auc_ci": [
-          0.5678128919583147,
-          0.718064894665889
+          0.567887941538426,
+          0.7181340627033556
         ],
-        "auc_out_of_sample": 0.7023411371237458,
+        "auc_out_of_sample": 0.7033333333333334,
         "auc_out_of_sample_ci": [
-          0.3685971248626287,
+          0.36978038961131326,
           1.0
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 1.4146875,
-        "tie_share": 0.002982107355864811,
+        "top_decile_lift": 1.41609375,
+        "tie_share": 0.0029791459781529296,
         "tie_value": 606.0,
         "auc_by_age_band": {
           "<1h": 0.5142628205128205,
-          "1-6h": 0.5585979828290406,
+          "1-6h": 0.5591952111739275,
           "6-48h": 0.731081081081081,
           ">48h": 0.7370892018779343
         },
@@ -573,12 +573,12 @@
       },
       {
         "feature": "value_per_trade",
-        "n": 1287,
+        "n": 1288,
         "positives": 127,
-        "auc": 0.6346185175128971,
+        "auc": 0.6349196660494958,
         "auc_ci": [
-          0.5804827538092929,
-          0.6887542812165013
+          0.5807888731199856,
+          0.689050458979006
         ],
         "auc_out_of_sample": 0.6622922134733158,
         "auc_out_of_sample_ci": [
@@ -586,12 +586,12 @@
           0.9026160963989085
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 1.3459030511811025,
-        "tie_share": 0.000777000777000777,
+        "top_decile_lift": 1.3469488188976377,
+        "tie_share": 0.0007763975155279503,
         "tie_value": 120.02728921412664,
         "auc_by_age_band": {
           "<1h": 0.5295871773366881,
-          "1-6h": 0.6138173500508303,
+          "1-6h": 0.6146661031276416,
           "6-48h": 0.8324530516431925,
           ">48h": 0.7669117647058824
         },
@@ -602,25 +602,25 @@
       },
       {
         "feature": "price_change_6h_pct",
-        "n": 1006,
+        "n": 1007,
         "positives": 64,
-        "auc": 0.6181827229299363,
+        "auc": 0.6181485286320254,
         "auc_ci": [
-          0.5427933171687868,
-          0.6935721286910858
+          0.5427608525446821,
+          0.6935362047193687
         ],
-        "auc_out_of_sample": 0.7937569676700111,
+        "auc_out_of_sample": 0.7944444444444444,
         "auc_out_of_sample_ci": [
-          0.48815087463002116,
+          0.4891476287319824,
           1.0
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 0.9431250000000001,
-        "tie_share": 0.003976143141153081,
+        "top_decile_lift": 0.9440625,
+        "tie_share": 0.003972194637537239,
         "tie_value": 606.0,
         "auc_by_age_band": {
           "<1h": 0.5142628205128205,
-          "1-6h": 0.5585979828290406,
+          "1-6h": 0.5591952111739275,
           "6-48h": 0.37945945945945947,
           ">48h": 0.8380503144654088
         },
@@ -631,25 +631,25 @@
       },
       {
         "feature": "buy_pressure_24h",
-        "n": 1008,
+        "n": 1009,
         "positives": 64,
-        "auc": 0.6104839777542372,
+        "auc": 0.609837962962963,
         "auc_ci": [
-          0.5350712983195216,
-          0.6858966571889529
+          0.5344261137820756,
+          0.6852498121438504
         ],
-        "auc_out_of_sample": 0.7077777777777777,
+        "auc_out_of_sample": 0.7055555555555556,
         "auc_out_of_sample_ci": [
-          0.3750888416242918,
+          0.3724286525836709,
           1.0
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 2.0475000000000003,
-        "tie_share": 0.002976190476190476,
+        "top_decile_lift": 1.891875,
+        "tie_share": 0.002973240832507433,
         "tie_value": 1.0,
         "auc_by_age_band": {
           "<1h": 0.6625,
-          "1-6h": 0.5322997416020672,
+          "1-6h": 0.5309278350515464,
           "6-48h": 0.5383783783783784,
           ">48h": 0.6090342679127726
         },
@@ -660,21 +660,21 @@
       },
       {
         "feature": "txn_accel_6h_24h",
-        "n": 1287,
+        "n": 1288,
         "positives": 127,
-        "auc": 0.6089736627749117,
+        "auc": 0.6087916336039391,
         "auc_ci": [
-          0.5546595269692832,
-          0.6632877985805402
+          0.554478734599673,
+          0.6631045326082051
         ],
-        "auc_out_of_sample": 0.6517935258092739,
+        "auc_out_of_sample": 0.6506999125109362,
         "auc_out_of_sample_ci": [
-          0.41082877875699586,
-          0.8927582728615518
+          0.40967797381635196,
+          0.8917218512055204
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 2.850147637795276,
-        "tie_share": 0.6114996114996115,
+        "top_decile_lift": 2.8523622047244093,
+        "tie_share": 0.6118012422360248,
         "tie_value": 4.0,
         "auc_by_age_band": {
           "<1h": 0.5,
@@ -689,25 +689,25 @@
       },
       {
         "feature": "buy_pressure_1h",
-        "n": 999,
+        "n": 1000,
         "positives": 64,
-        "auc": 0.592471590909091,
+        "auc": 0.5918386084401709,
         "auc_ci": [
-          0.5170758510235554,
-          0.6678673307946266
+          0.5164486452846231,
+          0.6672285715957187
         ],
-        "auc_out_of_sample": 0.7205387205387206,
+        "auc_out_of_sample": 0.7171717171717171,
         "auc_out_of_sample_ci": [
-          0.3905861669680536,
+          0.38645420240178935,
           1.0
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 0.9460227272727273,
-        "tie_share": 0.01701701701701702,
+        "top_decile_lift": 0.9375,
+        "tie_share": 0.017,
         "tie_value": 1.0,
         "auc_by_age_band": {
           "<1h": 0.6625,
-          "1-6h": 0.5399465151261909,
+          "1-6h": 0.5385513044927899,
           "6-48h": 0.5230769230769231,
           ">48h": 0.37799043062200954
         },
@@ -718,27 +718,27 @@
       },
       {
         "feature": "top10_ex_lp_pct",
-        "n": 1225,
+        "n": 1226,
         "positives": 114,
-        "auc": 0.43899916307420217,
+        "auc": 0.438344061592831,
         "auc_ci": [
-          0.38570376135847406,
-          0.4922945647899303
+          0.3850824548222971,
+          0.49160566836336494
         ],
-        "auc_out_of_sample": 0.494475138121547,
+        "auc_out_of_sample": 0.49355432780847147,
         "auc_out_of_sample_ci": [
-          0.2621118395534653,
-          0.7268384366896287
+          0.26133594040976243,
+          0.7257727152071805
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 1.4092608570606844,
-        "tie_share": 0.008979591836734694,
+        "top_decile_lift": 1.4104112740868566,
+        "tie_share": 0.00897226753670473,
         "tie_value": 100.0,
         "auc_by_age_band": {
           "<1h": 0.3303398058252427,
-          "1-6h": 0.39650486362769405,
-          "6-48h": 0.4157051282051282,
-          ">48h": 0.4847014925373134
+          "1-6h": 0.3956281813424671,
+          "6-48h": 0.41474358974358977,
+          ">48h": 0.4843283582089552
         },
         "separates": true,
         "survives_strata": false,
@@ -747,12 +747,12 @@
       },
       {
         "feature": "lp_locked_pct",
-        "n": 1212,
+        "n": 1213,
         "positives": 115,
-        "auc": 0.44223772343545636,
+        "auc": 0.441704284469787,
         "auc_ci": [
-          0.38896096484533527,
-          0.49551448202557746
+          0.3884549354774801,
+          0.49495363346209387
         ],
         "auc_out_of_sample": 0.388268156424581,
         "auc_out_of_sample_ci": [
@@ -760,13 +760,13 @@
           0.5971790559644008
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 0.958102766798419,
-        "tie_share": 0.3110561056105611,
+        "top_decile_lift": 0.9588932806324111,
+        "tie_share": 0.31162407254740315,
         "tie_value": 100.0,
         "auc_by_age_band": {
           "<1h": 0.37435086927071576,
-          "1-6h": 0.41557265731100046,
-          "6-48h": 0.42287581699346405,
+          "1-6h": 0.41484343637093535,
+          "6-48h": 0.4218954248366013,
           ">48h": 0.5136882129277567
         },
         "separates": true,
@@ -776,25 +776,25 @@
       },
       {
         "feature": "mindshare_percentile",
-        "n": 1287,
+        "n": 1288,
         "positives": 127,
-        "auc": 0.4468028780885148,
+        "auc": 0.4465909784532747,
         "auc_ci": [
-          0.39578686642249133,
-          0.4978188897545383
+          0.39558649201583246,
+          0.497595464890717
         ],
-        "auc_out_of_sample": 0.4809711286089239,
+        "auc_out_of_sample": 0.48031496062992124,
         "auc_out_of_sample_ci": [
-          0.25095131037057383,
-          0.7109909468472739
+          0.2504092843112713,
+          0.7102206369485712
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 0.3958538385826772,
-        "tie_share": 0.04584304584304584,
+        "top_decile_lift": 0.3961614173228346,
+        "tie_share": 0.04580745341614907,
         "tie_value": 100.0,
         "auc_by_age_band": {
           "<1h": 0.4171559034572733,
-          "1-6h": 0.3915198237885463,
+          "1-6h": 0.39133558748943365,
           "6-48h": 0.38321596244131456,
           ">48h": 0.5773897058823529
         },
@@ -805,25 +805,25 @@
       },
       {
         "feature": "data_completeness",
-        "n": 1287,
+        "n": 1288,
         "positives": 127,
-        "auc": 0.45289505837632366,
+        "auc": 0.45312552985140425,
         "auc_ci": [
-          0.4016241380844655,
-          0.5041659786681818
+          0.40184761603646474,
+          0.5044034436663437
         ],
-        "auc_out_of_sample": 0.679352580927384,
+        "auc_out_of_sample": 0.6780402449693789,
         "auc_out_of_sample_ci": [
-          0.44043227488689884,
-          0.9182728869678692
+          0.43899573472342684,
+          0.917084755215331
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 2.6126353346456694,
-        "tie_share": 0.494949494949495,
+        "top_decile_lift": 2.6146653543307083,
+        "tie_share": 0.4945652173913043,
         "tie_value": 0.4444444444444444,
         "auc_by_age_band": {
           "<1h": 0.5785108563973534,
-          "1-6h": 0.47604625550660795,
+          "1-6h": 0.47658495350803043,
           "6-48h": 0.3788145539906103,
           ">48h": 0.6415441176470589
         },
@@ -834,12 +834,12 @@
       },
       {
         "feature": "turnover_24h",
-        "n": 1287,
+        "n": 1288,
         "positives": 127,
-        "auc": 0.543850122183003,
+        "auc": 0.5438496544521082,
         "auc_ci": [
-          0.48997096454239497,
-          0.597729279823611
+          0.48997257879818285,
+          0.5977267301060336
         ],
         "auc_out_of_sample": 0.5896762904636921,
         "auc_out_of_sample_ci": [
@@ -847,12 +847,12 @@
           0.8311563944463245
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 0.712536909448819,
-        "tie_share": 0.000777000777000777,
+        "top_decile_lift": 0.7130905511811023,
+        "tie_share": 0.0007763975155279503,
         "tie_value": 0.24459847038601715,
         "auc_by_age_band": {
           "<1h": 0.4333240145373218,
-          "1-6h": 0.4822517790579465,
+          "1-6h": 0.4824175824175824,
           "6-48h": 0.511443661971831,
           ">48h": 0.6525735294117647
         },
@@ -862,55 +862,26 @@
         "verdict": "no separation (interval spans 0.5)"
       },
       {
-        "feature": "declared_telegram",
-        "n": 1284,
-        "positives": 127,
-        "auc": 0.4601365192358734,
-        "auc_ci": [
-          0.40856823037866813,
-          0.5117048080930786
-        ],
-        "auc_out_of_sample": 0.46885964912280703,
-        "auc_out_of_sample_ci": [
-          0.2410253100595851,
-          0.696693988186029
-        ],
-        "holds_out_of_sample": false,
-        "top_decile_lift": 2.7645177165354333,
-        "tie_share": 0.7313084112149533,
-        "tie_value": 0.0,
-        "auc_by_age_band": {
-          "<1h": 0.5311247786785948,
-          "1-6h": 0.47339884784818703,
-          "6-48h": 0.44747652582159625,
-          ">48h": 0.3953531598513011
-        },
-        "separates": false,
-        "survives_strata": false,
-        "is_control": false,
-        "verdict": "artefact: pinned value, and no separation inside an age band"
-      },
-      {
         "feature": "volume_24h_usd",
-        "n": 1287,
+        "n": 1288,
         "positives": 127,
-        "auc": 0.539743415693728,
+        "auc": 0.5398278703534152,
         "auc_ci": [
-          0.48593276091061366,
-          0.5935540704768423
+          0.48601785118483687,
+          0.5936378895219935
         ],
-        "auc_out_of_sample": 0.6496062992125984,
+        "auc_out_of_sample": 0.6500437445319335,
         "auc_out_of_sample_ci": [
-          0.40852895786767696,
-          0.8906836405575198
+          0.4089883498219459,
+          0.8910991392419211
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 0.8708784448818898,
-        "tie_share": 0.000777000777000777,
+        "top_decile_lift": 0.8715551181102361,
+        "tie_share": 0.0007763975155279503,
         "tie_value": 1131737.31,
         "auc_by_age_band": {
           "<1h": 0.4520547945205479,
-          "1-6h": 0.49826330057607593,
+          "1-6h": 0.4986897717666948,
           "6-48h": 0.5290492957746479,
           ">48h": 0.6988970588235294
         },
@@ -920,13 +891,42 @@
         "verdict": "no separation (interval spans 0.5)"
       },
       {
-        "feature": "socials_declared_n",
-        "n": 1284,
+        "feature": "declared_telegram",
+        "n": 1285,
         "positives": 127,
-        "auc": 0.46062311571468434,
+        "auc": 0.4602559395101519,
         "auc_ci": [
-          0.40903584613913874,
-          0.5122103852902299
+          0.40868542548145786,
+          0.5118264535388459
+        ],
+        "auc_out_of_sample": 0.46885964912280703,
+        "auc_out_of_sample_ci": [
+          0.2410253100595851,
+          0.696693988186029
+        ],
+        "holds_out_of_sample": false,
+        "top_decile_lift": 2.7666707677165356,
+        "tie_share": 0.7315175097276264,
+        "tie_value": 0.0,
+        "auc_by_age_band": {
+          "<1h": 0.5311247786785948,
+          "1-6h": 0.4736263736263736,
+          "6-48h": 0.44747652582159625,
+          ">48h": 0.3953531598513011
+        },
+        "separates": false,
+        "survives_strata": false,
+        "is_control": false,
+        "verdict": "artefact: pinned value, and no separation inside an age band"
+      },
+      {
+        "feature": "socials_declared_n",
+        "n": 1285,
+        "positives": 127,
+        "auc": 0.4606367209280187,
+        "auc_ci": [
+          0.40905135900514283,
+          0.5122220828508947
         ],
         "auc_out_of_sample": 0.47214912280701754,
         "auc_out_of_sample_ci": [
@@ -934,12 +934,12 @@
           0.7005962405101531
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 2.2906003937007875,
-        "tie_share": 0.5685358255451713,
+        "top_decile_lift": 2.292384350393701,
+        "tie_share": 0.5688715953307393,
         "tie_value": 2.0,
         "auc_by_age_band": {
           "<1h": 0.5263721927127015,
-          "1-6h": 0.4684852592341579,
+          "1-6h": 0.4684699915469146,
           "6-48h": 0.4611208920187793,
           ">48h": 0.38159851301115244
         },
@@ -950,12 +950,12 @@
       },
       {
         "feature": "mindshare_share_pct",
-        "n": 1287,
+        "n": 1288,
         "positives": 127,
-        "auc": 0.46371843605756174,
+        "auc": 0.4634275366741948,
         "auc_ci": [
-          0.4120191796061842,
-          0.5154176925089392
+          0.41174179534697153,
+          0.515113278001418
         ],
         "auc_out_of_sample": 0.4540682414698163,
         "auc_out_of_sample_ci": [
@@ -963,12 +963,12 @@
           0.6789792099891924
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 0.3958538385826772,
-        "tie_share": 0.000777000777000777,
+        "top_decile_lift": 0.3961614173228346,
+        "tie_share": 0.0007763975155279503,
         "tie_value": 2.4853967983748477,
         "auc_by_age_band": {
           "<1h": 0.4444133817910726,
-          "1-6h": 0.414647577092511,
+          "1-6h": 0.4141589180050719,
           "6-48h": 0.3538732394366197,
           ">48h": 0.6091911764705882
         },
@@ -979,12 +979,12 @@
       },
       {
         "feature": "price_change_5m_pct",
-        "n": 921,
+        "n": 922,
         "positives": 63,
-        "auc": 0.5337810337810338,
+        "auc": 0.5336031191677292,
         "auc_ci": [
-          0.4586724036448281,
-          0.6088896639172395
+          0.458502500858717,
+          0.6087037374767413
         ],
         "auc_out_of_sample": 0.13138686131386862,
         "auc_out_of_sample_ci": [
@@ -992,12 +992,12 @@
           0.26532108741774457
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 2.5424430641821942,
-        "tie_share": 0.0054288816503800215,
+        "top_decile_lift": 2.54520358868185,
+        "tie_share": 0.005422993492407809,
         "tie_value": 0.29,
         "auc_by_age_band": {
           "<1h": 0.5912828947368421,
-          "1-6h": 0.4729885057471264,
+          "1-6h": 0.4726190476190476,
           "6-48h": 0.48988095238095236,
           ">48h": 0.3522012578616352
         },
@@ -1008,25 +1008,25 @@
       },
       {
         "feature": "liquidity_over_mcap",
-        "n": 1283,
+        "n": 1284,
         "positives": 127,
-        "auc": 0.5203321254393374,
+        "auc": 0.5205085103342203,
         "auc_ci": [
-          0.4669005647750006,
-          0.5737636861036741
+          0.46707514711046383,
+          0.5739418735579768
         ],
-        "auc_out_of_sample": 0.5514511873350924,
+        "auc_out_of_sample": 0.5513157894736842,
         "auc_out_of_sample_ci": [
-          0.3122686085868594,
-          0.7906337660833254
+          0.3121498207252391,
+          0.7904817582221293
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 0.5524729330708661,
-        "tie_share": 0.000779423226812159,
+        "top_decile_lift": 0.5529035433070866,
+        "tie_share": 0.000778816199376947,
         "tie_value": 0.07541355705600206,
         "auc_by_age_band": {
           "<1h": 0.5620165874569005,
-          "1-6h": 0.4871936691626957,
+          "1-6h": 0.48747665138393614,
           "6-48h": 0.49439858490566035,
           ">48h": 0.5398523985239853
         },
@@ -1037,12 +1037,12 @@
       },
       {
         "feature": "fdv_over_mcap",
-        "n": 1287,
+        "n": 1288,
         "positives": 127,
-        "auc": 0.5141766223187619,
+        "auc": 0.5141779758150387,
         "auc_ci": [
-          0.46089870105814595,
-          0.567454543579378
+          0.460902225626032,
+          0.5674537260040453
         ],
         "auc_out_of_sample": 0.49606299212598426,
         "auc_out_of_sample_ci": [
@@ -1050,12 +1050,12 @@
           0.7285626136221846
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 2.216781496062992,
-        "tie_share": 0.9603729603729604,
+        "top_decile_lift": 2.218503937007874,
+        "tie_share": 0.9604037267080745,
         "tie_value": 1.0,
         "auc_by_age_band": {
           "<1h": 0.4931506849315068,
-          "1-6h": 0.5274271433412403,
+          "1-6h": 0.5274302620456467,
           "6-48h": 0.5616197183098591,
           ">48h": 0.45349264705882353
         },
@@ -1066,25 +1066,25 @@
       },
       {
         "feature": "liquidity_usd",
-        "n": 1283,
+        "n": 1284,
         "positives": 127,
-        "auc": 0.5098016510911915,
+        "auc": 0.5101913038743968,
         "auc_ci": [
-          0.4566241468291843,
-          0.5629791553531986
+          0.45700608962554307,
+          0.5633765181232506
         ],
-        "auc_out_of_sample": 0.36895338610378187,
+        "auc_out_of_sample": 0.36798245614035086,
         "auc_out_of_sample_ci": [
-          0.16591366255455917,
-          0.5719931096530045
+          0.1652489772890957,
+          0.570715934991606
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 0.5524729330708661,
-        "tie_share": 0.000779423226812159,
+        "top_decile_lift": 0.5529035433070866,
+        "tie_share": 0.000778816199376947,
         "tie_value": 348932.42,
         "auc_by_age_band": {
           "<1h": 0.5286552977355325,
-          "1-6h": 0.5386742682096665,
+          "1-6h": 0.5395652912209203,
           "6-48h": 0.5403891509433962,
           ">48h": 0.5756457564575646
         },
@@ -1095,12 +1095,12 @@
       },
       {
         "feature": "declared_x",
-        "n": 1284,
+        "n": 1285,
         "positives": 127,
-        "auc": 0.4907852918558041,
+        "auc": 0.49075245128037753,
         "auc_ci": [
-          0.43814612422765553,
-          0.5434244594839527
+          0.4381166095331336,
+          0.5433882930276215
         ],
         "auc_out_of_sample": 0.5596491228070175,
         "auc_out_of_sample_ci": [
@@ -1108,12 +1108,12 @@
           0.7994829645965263
         ],
         "holds_out_of_sample": true,
-        "top_decile_lift": 1.816683070866142,
-        "tie_share": 0.9221183800623053,
+        "top_decile_lift": 1.8180979330708662,
+        "tie_share": 0.9221789883268483,
         "tie_value": 1.0,
         "auc_by_age_band": {
           "<1h": 0.5196160656043239,
-          "1-6h": 0.47204337512707556,
+          "1-6h": 0.47197802197802197,
           "6-48h": 0.48210093896713613,
           ">48h": 0.48531598513011154
         },
@@ -1153,25 +1153,25 @@
       },
       {
         "feature": "mcap_usd",
-        "n": 1287,
+        "n": 1288,
         "positives": 127,
-        "auc": 0.49131821884333426,
+        "auc": 0.49139690871974334,
         "auc_ci": [
-          0.43866960642803354,
-          0.543966831258635
+          0.4387481850375539,
+          0.5440456324019328
         ],
-        "auc_out_of_sample": 0.39588801399825024,
+        "auc_out_of_sample": 0.39545056867891515,
         "auc_out_of_sample_ci": [
-          0.1850018314445745,
-          0.606774196551926
+          0.184685142186331,
+          0.6062159951714993
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 1.0292199803149606,
-        "tie_share": 0.001554001554001554,
+        "top_decile_lift": 1.03001968503937,
+        "tie_share": 0.0015527950310559005,
         "tie_value": 277887.0,
         "auc_by_age_band": {
           "<1h": 0.5088994501910353,
-          "1-6h": 0.5434174855981023,
+          "1-6h": 0.5437447168216399,
           "6-48h": 0.5176056338028169,
           ">48h": 0.5080882352941176
         },
@@ -1182,12 +1182,12 @@
       },
       {
         "feature": "declared_website",
-        "n": 1284,
+        "n": 1285,
         "positives": 127,
-        "auc": 0.4922791090180279,
+        "auc": 0.49219738076781855,
         "auc_ci": [
-          0.43959425152349074,
-          0.5449639665125651
+          0.439517315853377,
+          0.5448774456822602
         ],
         "auc_out_of_sample": 0.4964912280701754,
         "auc_out_of_sample_ci": [
@@ -1195,12 +1195,12 @@
           0.7290627020805353
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 1.8956692913385826,
-        "tie_share": 0.809190031152648,
+        "top_decile_lift": 1.8971456692913387,
+        "tie_share": 0.8093385214007782,
         "tie_value": 1.0,
         "auc_by_age_band": {
           "<1h": 0.4790793029540583,
-          "1-6h": 0.5144866147068791,
+          "1-6h": 0.5142857142857142,
           "6-48h": 0.511150234741784,
           ">48h": 0.41877323420074347
         },
@@ -1211,26 +1211,26 @@
       },
       {
         "feature": "holder_count",
-        "n": 1240,
+        "n": 1241,
         "positives": 118,
-        "auc": 0.5062766246714402,
+        "auc": 0.5068068279578006,
         "auc_ci": [
-          0.4513177999296235,
-          0.5612354494132569
+          0.45183563307705965,
+          0.5617780228385416
         ],
-        "auc_out_of_sample": 0.4811020036429873,
+        "auc_out_of_sample": 0.48251589464123523,
         "auc_out_of_sample_ci": [
-          0.25097043427219107,
-          0.7112335730137835
+          0.2521467499334504,
+          0.71288503934902
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 1.1016949152542375,
-        "tie_share": 0.027419354838709678,
+        "top_decile_lift": 1.1025833788955712,
+        "tie_share": 0.0273972602739726,
         "tie_value": 0.0,
         "auc_by_age_band": {
-          "<1h": 0.5593121693121693,
-          "1-6h": 0.585387996941896,
-          "6-48h": 0.5279106858054227,
+          "<1h": 0.5594179894179894,
+          "1-6h": 0.5866704805491991,
+          "6-48h": 0.5282296650717704,
           ">48h": 0.43339622641509434
         },
         "separates": false,
@@ -1240,12 +1240,12 @@
       },
       {
         "feature": "pair_count",
-        "n": 1287,
+        "n": 1288,
         "positives": 127,
-        "auc": 0.5061906054846592,
+        "auc": 0.5063582168508006,
         "auc_ci": [
-          0.45311625361779784,
-          0.5592649573515206
+          0.45328164956388717,
+          0.5594347841377141
         ],
         "auc_out_of_sample": 0.3694225721784777,
         "auc_out_of_sample_ci": [
@@ -1253,12 +1253,12 @@
           0.572593052248014
         ],
         "holds_out_of_sample": false,
-        "top_decile_lift": 1.266732283464567,
-        "tie_share": 0.6052836052836053,
+        "top_decile_lift": 1.2677165354330708,
+        "tie_share": 0.6055900621118012,
         "tie_value": 1.0,
         "auc_by_age_band": {
           "<1h": 0.5376479358866835,
-          "1-6h": 0.5097424601829889,
+          "1-6h": 0.5100803043110735,
           "6-48h": 0.48826291079812206,
           ">48h": 0.4920955882352941
         },
@@ -1369,7 +1369,7 @@
       },
       "safety": {
         "source": "goplus+rugcheck",
-        "collected_at_ms": 1798674597391,
+        "collected_at_ms": 1798700130959,
         "honeypot": false,
         "buy_tax_pct": 0.0,
         "sell_tax_pct": 0.0,
@@ -1377,20 +1377,24 @@
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 18.917369325172597,
-        "holder_count": 4030,
+        "top10_ex_lp_pct": 99.8567019275385,
+        "holder_count": 259,
         "deployer_address": "3utYZ7Aqqqe5S2ohuGZsWefQKdPqqkHHzZnqJkPJUgvK",
         "deployer_prior_rugs": 0,
         "rugged": false,
-        "risk_labels": []
+        "risk_labels": [
+          "Low Liquidity"
+        ]
       },
       "data_completeness": 0.3888888888888889,
       "fields_present": 21,
       "fields_expected": 54,
-      "score": 28.77814017914777,
-      "rank": 1,
-      "excluded": false,
-      "rejected_by": [],
+      "score": null,
+      "rank": null,
+      "excluded": true,
+      "rejected_by": [
+        "concentration"
+      ],
       "indeterminate_on": [],
       "pillar_scores": {
         "attention_velocity": null,
@@ -1473,20 +1477,22 @@
       },
       "safety": {
         "source": "goplus+rugcheck",
-        "collected_at_ms": 1798653015479,
+        "collected_at_ms": 1798700132108,
         "honeypot": false,
         "buy_tax_pct": 0.0,
         "sell_tax_pct": 0.0,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 83.3867460110797,
-        "top10_ex_lp_pct": 24.040076411756868,
-        "holder_count": 4994,
+        "lp_locked_pct": 98.84432634338667,
+        "top10_ex_lp_pct": 57.29736522049451,
+        "holder_count": 4721,
         "deployer_address": "CGVyGTuz5Zs5vuXCWRQPmbh4zzaypnt1gUrUC49ww8DA",
         "deployer_prior_rugs": 0,
         "rugged": false,
-        "risk_labels": []
+        "risk_labels": [
+          "Low Liquidity"
+        ]
       },
       "data_completeness": 0.3888888888888889,
       "fields_present": 21,
@@ -1494,10 +1500,10 @@
       "score": null,
       "rank": null,
       "excluded": true,
-      "rejected_by": [],
-      "indeterminate_on": [
-        "liquidity_lock"
+      "rejected_by": [
+        "concentration"
       ],
+      "indeterminate_on": [],
       "pillar_scores": {
         "attention_velocity": null,
         "community_depth": null,
@@ -1579,20 +1585,22 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653017266,
+        "collected_at_ms": 1798700135953,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 68.74729572512364,
-        "top10_ex_lp_pct": 44.00721697313616,
-        "holder_count": 6364,
+        "lp_locked_pct": 100.0,
+        "top10_ex_lp_pct": 94.47614714913936,
+        "holder_count": 913,
         "deployer_address": "Ht62StajmJBsiAdDzkAZKw5fsbWTkToqSgy2sHJCmREt",
         "deployer_prior_rugs": 0,
         "rugged": false,
-        "risk_labels": []
+        "risk_labels": [
+          "Low Liquidity"
+        ]
       },
       "data_completeness": 0.4444444444444444,
       "fields_present": 24,
@@ -1604,8 +1612,7 @@
         "concentration"
       ],
       "indeterminate_on": [
-        "sellability",
-        "liquidity_lock"
+        "sellability"
       ],
       "pillar_scores": {
         "attention_velocity": null,
@@ -1620,10 +1627,10 @@
       "thesis": null,
       "bear_case": null,
       "falsifier": null,
-      "max_multiple_24h": null,
+      "max_multiple_24h": 1.0,
       "max_multiple_7d": null,
-      "max_drawdown_before_peak_24h": null,
-      "survived_24h": null,
+      "max_drawdown_before_peak_24h": 0.0,
+      "survived_24h": false,
       "survived_7d": null
     },
     {
@@ -1688,7 +1695,7 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653020768,
+        "collected_at_ms": 1798700133961,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
@@ -1696,8 +1703,8 @@
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 99.90013811041999,
-        "holder_count": 360,
+        "top10_ex_lp_pct": 98.7017578366004,
+        "holder_count": 349,
         "deployer_address": "4MUizXRtKDg2cNaLnVX4pfWaqhcMiYqh4BW7Gsggjzhe",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -1730,10 +1737,10 @@
       "thesis": null,
       "bear_case": null,
       "falsifier": null,
-      "max_multiple_24h": null,
+      "max_multiple_24h": 1.0,
       "max_multiple_7d": null,
-      "max_drawdown_before_peak_24h": null,
-      "survived_24h": null,
+      "max_drawdown_before_peak_24h": 0.0,
+      "survived_24h": false,
       "survived_7d": null
     },
     {
@@ -1798,16 +1805,16 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653021337,
+        "collected_at_ms": 1798700135090,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 99.99448086593164,
-        "top10_ex_lp_pct": 86.86141968955748,
-        "holder_count": 4421,
+        "lp_locked_pct": 99.9938322656861,
+        "top10_ex_lp_pct": 90.67668506763572,
+        "holder_count": 4283,
         "deployer_address": "FD192HTUjSy5bHV8cbY7e5arqd14LAxZvz7xV8ivEaMK",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -1840,10 +1847,10 @@
       "thesis": null,
       "bear_case": null,
       "falsifier": null,
-      "max_multiple_24h": null,
+      "max_multiple_24h": 1.0625177105370418,
       "max_multiple_7d": null,
-      "max_drawdown_before_peak_24h": null,
-      "survived_24h": null,
+      "max_drawdown_before_peak_24h": 0.0,
+      "survived_24h": false,
       "survived_7d": null
     },
     {
@@ -1907,23 +1914,23 @@
         "price_change_24h_pct": 1490.0
       },
       "safety": {
-        "source": "goplus+rugcheck",
-        "collected_at_ms": 1798653016686,
-        "honeypot": false,
-        "buy_tax_pct": 0.0,
-        "sell_tax_pct": 0.0,
+        "source": "rugcheck",
+        "collected_at_ms": 1798700132992,
+        "honeypot": null,
+        "buy_tax_pct": null,
+        "sell_tax_pct": null,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 99.68582670894057,
-        "holder_count": 378,
+        "top10_ex_lp_pct": 99.68571421826621,
+        "holder_count": 367,
         "deployer_address": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
         "deployer_prior_rugs": 0,
         "rugged": false,
         "risk_labels": [
-          "Copycat token",
-          "Low Liquidity"
+          "Low Liquidity",
+          "Copycat token"
         ]
       },
       "data_completeness": 0.4444444444444444,
@@ -1935,7 +1942,9 @@
       "rejected_by": [
         "concentration"
       ],
-      "indeterminate_on": [],
+      "indeterminate_on": [
+        "sellability"
+      ],
       "pillar_scores": {
         "attention_velocity": null,
         "community_depth": null,
@@ -1949,10 +1958,10 @@
       "thesis": null,
       "bear_case": null,
       "falsifier": null,
-      "max_multiple_24h": null,
+      "max_multiple_24h": 1.0,
       "max_multiple_7d": null,
-      "max_drawdown_before_peak_24h": null,
-      "survived_24h": null,
+      "max_drawdown_before_peak_24h": 0.0,
+      "survived_24h": false,
       "survived_7d": null
     },
     {
@@ -2017,7 +2026,7 @@
       },
       "safety": {
         "source": "goplus",
-        "collected_at_ms": 1798653004715,
+        "collected_at_ms": 1798700120140,
         "honeypot": false,
         "buy_tax_pct": 0.0,
         "sell_tax_pct": 0.0,
@@ -2025,8 +2034,8 @@
         "freeze_active": false,
         "lp_burned": false,
         "lp_locked_pct": 0.0,
-        "top10_ex_lp_pct": 22.19961179146553,
-        "holder_count": 3340,
+        "top10_ex_lp_pct": 22.21178985161832,
+        "holder_count": 3291,
         "deployer_address": "0xbdbebd58cc8153ce74530bb342427579315915b2",
         "deployer_prior_rugs": 0,
         "rugged": null,
@@ -2125,20 +2134,22 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653022354,
+        "collected_at_ms": 1798700137068,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 73.96360241894551,
-        "top10_ex_lp_pct": 26.431658498299054,
-        "holder_count": 9420,
+        "lp_locked_pct": 84.07425447979881,
+        "top10_ex_lp_pct": 31.773255116819506,
+        "holder_count": 9222,
         "deployer_address": "6WKZCKrkV8wSVTaEsBrx2UABahZXxq6gyWLucJb8r5fz",
-        "deployer_prior_rugs": 0,
+        "deployer_prior_rugs": 1,
         "rugged": false,
-        "risk_labels": []
+        "risk_labels": [
+          "Creator history of rugged tokens"
+        ]
       },
       "data_completeness": 0.4444444444444444,
       "fields_present": 24,
@@ -2146,7 +2157,9 @@
       "score": null,
       "rank": null,
       "excluded": true,
-      "rejected_by": [],
+      "rejected_by": [
+        "deployer_history"
+      ],
       "indeterminate_on": [
         "sellability",
         "liquidity_lock"
@@ -2232,7 +2245,7 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653026603,
+        "collected_at_ms": 1798700138985,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
@@ -2240,8 +2253,8 @@
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 99.57849045882591,
-        "holder_count": 432,
+        "top10_ex_lp_pct": 99.58043537046335,
+        "holder_count": 425,
         "deployer_address": "4MUizXRtKDg2cNaLnVX4pfWaqhcMiYqh4BW7Gsggjzhe",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -2342,7 +2355,7 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653031186,
+        "collected_at_ms": 1798700140119,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
@@ -2350,8 +2363,8 @@
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 0.0,
-        "top10_ex_lp_pct": 89.88167262922641,
-        "holder_count": 2574,
+        "top10_ex_lp_pct": 90.26646024229967,
+        "holder_count": 2414,
         "deployer_address": "uatQWmjrJaix7x1fbuPXyYGeFKCrypG96HvXJb5xApY",
         "deployer_prior_rugs": 1,
         "rugged": false,
@@ -2362,7 +2375,6 @@
           "Single holder ownership",
           "Single holder ownership",
           "Low Liquidity",
-          "Copycat token",
           "High ownership"
         ]
       },
@@ -2461,7 +2473,7 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653035174,
+        "collected_at_ms": 1798700140981,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
@@ -2469,8 +2481,8 @@
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 99.71193276675051,
-        "holder_count": 310,
+        "top10_ex_lp_pct": 99.7120186379568,
+        "holder_count": 302,
         "deployer_address": "BeyJuk9dX6FisPCyniDaKxDtHqtpRc2Mn5ZYaaxY5gir",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -2571,16 +2583,16 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653031810,
+        "collected_at_ms": 1798700142132,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 31.233295374287398,
-        "top10_ex_lp_pct": 45.28145213610918,
-        "holder_count": 1927,
+        "lp_locked_pct": 30.264316483793856,
+        "top10_ex_lp_pct": 44.91836700093057,
+        "holder_count": 1919,
         "deployer_address": "C5s11aFzvcssVgZ85YKdh4UAffSM7tC84CdZ7ySfbMwz",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -2680,7 +2692,7 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653039070,
+        "collected_at_ms": 1798700138017,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
@@ -2689,7 +2701,7 @@
         "lp_burned": null,
         "lp_locked_pct": 100.0,
         "top10_ex_lp_pct": 99.97374341871462,
-        "holder_count": 94,
+        "holder_count": 92,
         "deployer_address": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -2790,16 +2802,16 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653039621,
+        "collected_at_ms": 1798700144134,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 94.29756623620655,
-        "top10_ex_lp_pct": 30.567624189822666,
-        "holder_count": 4149,
+        "lp_locked_pct": 94.42866684053757,
+        "top10_ex_lp_pct": 31.473909325121966,
+        "holder_count": 4125,
         "deployer_address": "9hA2jKBhH4HYDB6yabC5VrDs7XfMsYSnqk6cdLddhXXw",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -2897,7 +2909,7 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653044596,
+        "collected_at_ms": 1798700144971,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
@@ -2905,8 +2917,8 @@
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 0.3717127096765068,
-        "holder_count": 487,
+        "top10_ex_lp_pct": 0.14456308884607738,
+        "holder_count": 478,
         "deployer_address": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -3005,23 +3017,21 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653044050,
+        "collected_at_ms": 1798700142981,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 99.21594252563682,
-        "holder_count": 133,
+        "lp_locked_pct": 38.99682323321607,
+        "top10_ex_lp_pct": 98.44292775571435,
+        "holder_count": 194,
         "deployer_address": "3ibExs9ehVuMubZzeGcFBmpNRuz8gULcpapaaHVVcZev",
         "deployer_prior_rugs": 0,
         "rugged": false,
         "risk_labels": [
-          "Top 10 holders high ownership",
-          "Single holder ownership",
-          "High ownership"
+          "Low amount of LP Providers"
         ]
       },
       "data_completeness": 0.3888888888888889,
@@ -3034,7 +3044,8 @@
         "concentration"
       ],
       "indeterminate_on": [
-        "sellability"
+        "sellability",
+        "liquidity_lock"
       ],
       "pillar_scores": {
         "attention_velocity": null,
@@ -3117,7 +3128,7 @@
       },
       "safety": {
         "source": "goplus",
-        "collected_at_ms": 1798653006664,
+        "collected_at_ms": 1798700122140,
         "honeypot": false,
         "buy_tax_pct": 0.0,
         "sell_tax_pct": 0.0,
@@ -3125,8 +3136,8 @@
         "freeze_active": false,
         "lp_burned": false,
         "lp_locked_pct": 0.0,
-        "top10_ex_lp_pct": 91.90890677736967,
-        "holder_count": 74,
+        "top10_ex_lp_pct": 93.08187375092997,
+        "holder_count": 72,
         "deployer_address": "0xca6699d078ce9bfc9aee6a09f3e7ca713b3adbf9",
         "deployer_prior_rugs": 0,
         "rugged": null,
@@ -3224,17 +3235,17 @@
         "price_change_24h_pct": 1782.0
       },
       "safety": {
-        "source": "rugcheck",
-        "collected_at_ms": 1798653040780,
-        "honeypot": null,
-        "buy_tax_pct": null,
-        "sell_tax_pct": null,
+        "source": "goplus+rugcheck",
+        "collected_at_ms": 1798700146094,
+        "honeypot": false,
+        "buy_tax_pct": 0.0,
+        "sell_tax_pct": 0.0,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 85.93943766744846,
-        "top10_ex_lp_pct": 32.607742562686965,
-        "holder_count": 9700,
+        "lp_locked_pct": 85.84878075576813,
+        "top10_ex_lp_pct": 34.24335972558616,
+        "holder_count": 9474,
         "deployer_address": "3SNtctqXcMJESgtRxXF4hyW4xeCHAtQ3nJ61VwddNG9X",
         "deployer_prior_rugs": 1,
         "rugged": false,
@@ -3252,7 +3263,6 @@
         "deployer_history"
       ],
       "indeterminate_on": [
-        "sellability",
         "liquidity_lock"
       ],
       "pillar_scores": {
@@ -3336,16 +3346,16 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653046347,
+        "collected_at_ms": 1798700148208,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 50.56301719859233,
-        "top10_ex_lp_pct": 16.33101314331647,
-        "holder_count": 30455,
+        "lp_locked_pct": 69.5634257169369,
+        "top10_ex_lp_pct": 15.851791120505812,
+        "holder_count": 30784,
         "deployer_address": "uatQWmjrJaix7x1fbuPXyYGeFKCrypG96HvXJb5xApY",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -3443,16 +3453,16 @@
       },
       "safety": {
         "source": "goplus",
-        "collected_at_ms": 1798653008625,
+        "collected_at_ms": 1798700124141,
         "honeypot": false,
         "buy_tax_pct": 0.0,
-        "sell_tax_pct": 1.11,
+        "sell_tax_pct": 1.0,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": null,
-        "top10_ex_lp_pct": 101.59412367331761,
-        "holder_count": 117,
+        "top10_ex_lp_pct": 101.69643266045006,
+        "holder_count": 116,
         "deployer_address": "0xa53fcc7ac5ac9065b58a94fda6ac9d64744cef67",
         "deployer_prior_rugs": 0,
         "rugged": null,
@@ -3550,17 +3560,17 @@
         "price_change_24h_pct": 21.72
       },
       "safety": {
-        "source": "rugcheck",
-        "collected_at_ms": 1798653047138,
-        "honeypot": null,
-        "buy_tax_pct": null,
-        "sell_tax_pct": null,
+        "source": "goplus+rugcheck",
+        "collected_at_ms": 1798700147161,
+        "honeypot": false,
+        "buy_tax_pct": 0.0,
+        "sell_tax_pct": 0.0,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 92.70372253013079,
-        "top10_ex_lp_pct": 29.838121800282778,
-        "holder_count": 3767,
+        "lp_locked_pct": 95.81737631156261,
+        "top10_ex_lp_pct": 29.486515589135642,
+        "holder_count": 3920,
         "deployer_address": "B8ANwbzbXCPkbpCZrA5GUJhM1Xzq5fGFV1xZHC84hyhR",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -3569,14 +3579,11 @@
       "data_completeness": 0.3888888888888889,
       "fields_present": 21,
       "fields_expected": 54,
-      "score": null,
-      "rank": null,
-      "excluded": true,
+      "score": 24.091811101702103,
+      "rank": 1,
+      "excluded": false,
       "rejected_by": [],
-      "indeterminate_on": [
-        "sellability",
-        "liquidity_lock"
-      ],
+      "indeterminate_on": [],
       "pillar_scores": {
         "attention_velocity": null,
         "community_depth": 5.204561403508771,
@@ -3658,7 +3665,7 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653049571,
+        "collected_at_ms": 1798700149979,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
@@ -3666,8 +3673,8 @@
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 95.91865007198504,
-        "holder_count": 507,
+        "top10_ex_lp_pct": 96.02064621698841,
+        "holder_count": 499,
         "deployer_address": "Ht62StajmJBsiAdDzkAZKw5fsbWTkToqSgy2sHJCmREt",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -3768,16 +3775,16 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653056052,
+        "collected_at_ms": 1798700150982,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 97.25182767962777,
+        "lp_locked_pct": 97.17269199467329,
         "top10_ex_lp_pct": 99.82418950884008,
-        "holder_count": 491,
+        "holder_count": 479,
         "deployer_address": "4MUizXRtKDg2cNaLnVX4pfWaqhcMiYqh4BW7Gsggjzhe",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -3878,7 +3885,7 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653053148,
+        "collected_at_ms": 1798700148984,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
@@ -3886,8 +3893,8 @@
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 99.89509530945203,
-        "holder_count": 459,
+        "top10_ex_lp_pct": 99.89512310116024,
+        "holder_count": 446,
         "deployer_address": "3utYZ7Aqqqe5S2ohuGZsWefQKdPqqkHHzZnqJkPJUgvK",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -3988,16 +3995,16 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653057819,
+        "collected_at_ms": 1798700153108,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
-        "lp_locked_pct": 90.75987237311854,
-        "top10_ex_lp_pct": 30.431522727284545,
-        "holder_count": 7864,
+        "lp_locked_pct": 91.46666896749457,
+        "top10_ex_lp_pct": 29.5378214310043,
+        "holder_count": 7679,
         "deployer_address": "CG5eXW7HRWDScjxcsduU3xoVENoPENnFBGGdiaZ59MTE",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -4095,7 +4102,7 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653056733,
+        "collected_at_ms": 1798700151956,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
@@ -4103,8 +4110,8 @@
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 99.92147912338113,
-        "holder_count": 661,
+        "top10_ex_lp_pct": 99.87852054072145,
+        "holder_count": 659,
         "deployer_address": "Ht62StajmJBsiAdDzkAZKw5fsbWTkToqSgy2sHJCmREt",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -4205,7 +4212,7 @@
       },
       "safety": {
         "source": "rugcheck",
-        "collected_at_ms": 1798653058468,
+        "collected_at_ms": 1798700154001,
         "honeypot": null,
         "buy_tax_pct": null,
         "sell_tax_pct": null,
@@ -4213,8 +4220,8 @@
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 5.94153263674686,
-        "holder_count": 11470,
+        "top10_ex_lp_pct": 6.01604354908406,
+        "holder_count": 11644,
         "deployer_address": "AmuAa1DmzUdrRf7L95iC1CW1oojPhWzsUkxSN4JeYXPT",
         "deployer_prior_rugs": 0,
         "rugged": false,
@@ -4526,16 +4533,16 @@
         "price_change_24h_pct": 236.0
       },
       "safety": {
-        "source": "goplus+rugcheck",
-        "collected_at_ms": 1798674598617,
-        "honeypot": false,
-        "buy_tax_pct": 0.0,
-        "sell_tax_pct": 0.0,
+        "source": "rugcheck",
+        "collected_at_ms": 1798700154956,
+        "honeypot": null,
+        "buy_tax_pct": null,
+        "sell_tax_pct": null,
         "mint_revoked": true,
         "freeze_active": false,
         "lp_burned": null,
         "lp_locked_pct": 100.0,
-        "top10_ex_lp_pct": 99.97999999999999,
+        "top10_ex_lp_pct": 99.95172319162083,
         "holder_count": 139,
         "deployer_address": "4MUizXRtKDg2cNaLnVX4pfWaqhcMiYqh4BW7Gsggjzhe",
         "deployer_prior_rugs": 0,
@@ -4553,7 +4560,9 @@
       "rejected_by": [
         "concentration"
       ],
-      "indeterminate_on": [],
+      "indeterminate_on": [
+        "sellability"
+      ],
       "pillar_scores": {
         "attention_velocity": null,
         "community_depth": null,
@@ -6552,7 +6561,7 @@
       "chain": "solana",
       "contract": "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump",
       "ts": 1798082988969,
-      "outcome_window_closed": false,
+      "outcome_window_closed": true,
       "snapshot_date": "2026-12-24",
       "trigger": "mcap_250k",
       "trigger_mcap_crossed": true,
@@ -6651,10 +6660,10 @@
       "bear_case": null,
       "falsifier": null,
       "max_multiple_24h": 2.071402034087215,
-      "max_multiple_7d": null,
+      "max_multiple_7d": 2.071402034087215,
       "max_drawdown_before_peak_24h": 0.0,
       "survived_24h": false,
-      "survived_7d": null
+      "survived_7d": false
     },
     {
       "snapshot_id": "5d5183fc-ad80-4d87-8b25-dd7f546987c2",
@@ -6662,7 +6671,7 @@
       "chain": "solana",
       "contract": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
       "ts": 1798082988969,
-      "outcome_window_closed": false,
+      "outcome_window_closed": true,
       "snapshot_date": "2026-12-24",
       "trigger": "mcap_250k",
       "trigger_mcap_crossed": true,
@@ -6759,10 +6768,10 @@
       "bear_case": null,
       "falsifier": null,
       "max_multiple_24h": 1.0,
-      "max_multiple_7d": null,
+      "max_multiple_7d": 1.0,
       "max_drawdown_before_peak_24h": 0.0,
       "survived_24h": false,
-      "survived_7d": null
+      "survived_7d": false
     },
     {
       "snapshot_id": "0aa23905-e03b-4acd-afd9-75f59ca4a624",
